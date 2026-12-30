@@ -209,22 +209,28 @@ img{height:auto}
 .page-card img{width:100%;aspect-ratio:600/848;object-fit:cover;background:#fff}
 .offer img{width:238px;box-shadow:none;border-radius:0}
 .offer-tag{display:inline-block;background:#fef9c3;color:#854d0e;border:1px solid #fde047;border-radius:999px;font-size:12.5px;font-weight:800;padding:6px 14px;margin-bottom:10px;letter-spacing:.01em}
+.sticky{transition:transform .25s ease,opacity .25s ease}
+.sticky.hide{transform:translateY(110%);opacity:0;pointer-events:none}
 @media(max-width:699px){
-.bar{font-size:12px;padding:6px 10px}
-.hero{padding:18px 0 24px}
-.kicker{font-size:11px;padding:4px 11px}
-.hero .sub{font-size:14.5px;line-height:1.42;margin:0 0 12px}
-.hero .bullets{gap:7px;margin:0 0 14px}
-.hero .bullets li{padding:9px 12px;gap:10px;font-size:13.5px;line-height:1.35;border-radius:11px}
-.bic{flex:0 0 32px;height:32px}
-.bic svg{width:28px;height:28px}
-.cta-row{gap:10px}
-.hero .cta{padding:13px 16px;font-size:16.5px;gap:11px}
-.cart-ic{flex:0 0 40px;height:40px}
-.cart-ic svg{width:22px;height:22px}
-.hero .micro{margin-top:9px;font-size:12px}
-.hero .mock{margin:16px auto 18px;max-width:340px}
-.trust{margin-top:18px;padding:14px;gap:12px 10px}
+.bar{font-size:11.5px;padding:6px 10px}
+.hero{padding:14px 0 22px}
+.kicker{font-size:10.5px;padding:4px 10px}
+.hero h1{font-size:clamp(23px,6.6vw,29px);line-height:1.12;margin:8px 0 6px}
+.hero .sub{font-size:14px;line-height:1.38;margin:0 0 10px}
+.hero .bullets{gap:6px;margin:0 0 12px}
+.hero .bullets li{padding:7px 10px;gap:9px;font-size:13px;line-height:1.32;border-radius:10px}
+.bic{flex:0 0 26px;height:26px}
+.bic svg{width:24px;height:24px}
+.cta-row{gap:8px}
+.hero .cta{padding:12px 15px;font-size:16px;gap:10px}
+.cart-ic{flex:0 0 38px;height:38px}
+.cart-ic svg{width:20px;height:20px}
+.secure svg{width:22px;height:22px}
+.secure b{font-size:13px}
+.secure small{font-size:11.5px}
+.hero .micro{margin-top:8px;font-size:11.5px}
+.hero .mock{margin:14px auto 16px;max-width:330px}
+.trust{margin-top:16px;padding:12px;gap:10px 8px}
 }
 @media(min-width:700px){.hero h1{font-size:42px;margin:16px 0 12px}.hero .mock{max-width:470px}.offer img{width:272px}}
 @media(min-width:1024px){.hero h1{font-size:48px;line-height:1.14}.hero .mock{max-width:505px}.carousel{max-width:940px}.offer img{width:292px}}
@@ -349,12 +355,12 @@ img{height:auto}
 <h2>Abra o guia: páginas reais, <mark>sem maquiagem</mark></h2>
 <p class="lead">Nada de promessa vaga. É isto que você recebe, página por página.</p>
 <div class="carousel" id="amostras">
-<figure class="page-card"><button type="button" class="page-open" data-full="amostras/pagina-4.js" data-title="Linha do tempo: o que mudou em 2026" aria-label="Ampliar e ler: Linha do tempo: o que mudou em 2026"><img src="img/amostra-4.webp" alt="Trecho da página da linha do tempo de 2026" width="760" height="608" decoding="async" loading="lazy"><span class="zoom-hint">🔍 Toque para ampliar e ler</span></button><figcaption>Linha do tempo: o que mudou em 2026</figcaption></figure>
-<figure class="page-card"><button type="button" class="page-open" data-full="amostras/pagina-6.js" data-title="Mapa: 12 UFs operando (leitura 19/11/2026)" aria-label="Ampliar e ler: Mapa: 12 UFs operando (leitura 19/11/2026)"><img src="img/amostra-6.webp" alt="Trecho da página do mapa de estados" width="760" height="608" decoding="async" loading="lazy"><span class="zoom-hint">🔍 Toque para ampliar e ler</span></button><figcaption>Mapa: 12 UFs operando (leitura 19/11/2026)</figcaption></figure>
-<figure class="page-card"><button type="button" class="page-open" data-full="amostras/pagina-9.js" data-title="Consignação em 5 passos" aria-label="Ampliar e ler: Consignação em 5 passos"><img src="img/amostra-9.webp" alt="Trecho da página de consignação passo a passo" width="760" height="608" decoding="async" loading="lazy"><span class="zoom-hint">🔍 Toque para ampliar e ler</span></button><figcaption>Consignação em 5 passos</figcaption></figure>
-<figure class="page-card"><button type="button" class="page-open" data-full="amostras/pagina-11.js" data-title="Custos reais em 3 camadas" aria-label="Ampliar e ler: Custos reais em 3 camadas"><img src="img/amostra-11.webp" alt="Trecho da página de custos por operação" width="760" height="608" decoding="async" loading="lazy"><span class="zoom-hint">🔍 Toque para ampliar e ler</span></button><figcaption>Custos reais em 3 camadas</figcaption></figure>
-<figure class="page-card"><button type="button" class="page-open" data-full="amostras/pagina-16.js" data-title="Checklist de adequação da loja" aria-label="Ampliar e ler: Checklist de adequação da loja"><img src="img/amostra-16.webp" alt="Trecho da página do checklist de adequação" width="760" height="608" decoding="async" loading="lazy"><span class="zoom-hint">🔍 Toque para ampliar e ler</span></button><figcaption>Checklist de adequação da loja</figcaption></figure>
-<figure class="page-card"><button type="button" class="page-open" data-full="amostras/pagina-17.js" data-title="Roteiro de 7 dias para organizar" aria-label="Ampliar e ler: Roteiro de 7 dias para organizar"><img src="img/amostra-17.webp" alt="Trecho da página do roteiro de 7 dias" width="760" height="608" decoding="async" loading="lazy"><span class="zoom-hint">🔍 Toque para ampliar e ler</span></button><figcaption>Roteiro de 7 dias para organizar</figcaption></figure>
+<figure class="page-card"><button type="button" class="page-open" data-full="amostras/pagina-4.webp" data-title="Linha do tempo: o que mudou em 2026" aria-label="Ampliar e ler: Linha do tempo: o que mudou em 2026"><img src="img/amostra-4.webp" alt="Trecho da página da linha do tempo de 2026" width="760" height="608" decoding="async" loading="lazy"><span class="zoom-hint">🔍 Toque para ampliar e ler</span></button><figcaption>Linha do tempo: o que mudou em 2026</figcaption></figure>
+<figure class="page-card"><button type="button" class="page-open" data-full="amostras/pagina-6.webp" data-title="Mapa: 12 UFs operando (leitura 19/11/2026)" aria-label="Ampliar e ler: Mapa: 12 UFs operando (leitura 19/11/2026)"><img src="img/amostra-6.webp" alt="Trecho da página do mapa de estados" width="760" height="608" decoding="async" loading="lazy"><span class="zoom-hint">🔍 Toque para ampliar e ler</span></button><figcaption>Mapa: 12 UFs operando (leitura 19/11/2026)</figcaption></figure>
+<figure class="page-card"><button type="button" class="page-open" data-full="amostras/pagina-9.webp" data-title="Consignação em 5 passos" aria-label="Ampliar e ler: Consignação em 5 passos"><img src="img/amostra-9.webp" alt="Trecho da página de consignação passo a passo" width="760" height="608" decoding="async" loading="lazy"><span class="zoom-hint">🔍 Toque para ampliar e ler</span></button><figcaption>Consignação em 5 passos</figcaption></figure>
+<figure class="page-card"><button type="button" class="page-open" data-full="amostras/pagina-11.webp" data-title="Custos reais em 3 camadas" aria-label="Ampliar e ler: Custos reais em 3 camadas"><img src="img/amostra-11.webp" alt="Trecho da página de custos por operação" width="760" height="608" decoding="async" loading="lazy"><span class="zoom-hint">🔍 Toque para ampliar e ler</span></button><figcaption>Custos reais em 3 camadas</figcaption></figure>
+<figure class="page-card"><button type="button" class="page-open" data-full="amostras/pagina-16.webp" data-title="Checklist de adequação da loja" aria-label="Ampliar e ler: Checklist de adequação da loja"><img src="img/amostra-16.webp" alt="Trecho da página do checklist de adequação" width="760" height="608" decoding="async" loading="lazy"><span class="zoom-hint">🔍 Toque para ampliar e ler</span></button><figcaption>Checklist de adequação da loja</figcaption></figure>
+<figure class="page-card"><button type="button" class="page-open" data-full="amostras/pagina-17.webp" data-title="Roteiro de 7 dias para organizar" aria-label="Ampliar e ler: Roteiro de 7 dias para organizar"><img src="img/amostra-17.webp" alt="Trecho da página do roteiro de 7 dias" width="760" height="608" decoding="async" loading="lazy"><span class="zoom-hint">🔍 Toque para ampliar e ler</span></button><figcaption>Roteiro de 7 dias para organizar</figcaption></figure>
 </div>
 <p class="samples-hint">👆 Toque em qualquer página para ampliar e ler em tela cheia</p>
 </div></section>
@@ -505,38 +511,42 @@ const CHECKOUT_URL = "https://pay.hotmart.com/E109278935G?checkoutMode=10";
 })();
 </script>
 
-<!-- Lightbox das amostras: página inteira em alta resolução, carregada só ao abrir -->
+<!-- Lightbox das amostras: páginas inteiras em .webp leve pré-carregadas ao aproximar -->
 <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Página ampliada do guia">
 <div class="lb-bar"><span class="t" id="lb-title"></span><span class="c" id="lb-count"></span><button type="button" class="lb-btn" id="lb-zoom">＋ Zoom</button><button type="button" class="lb-btn" id="lb-close" aria-label="Fechar">✕ Fechar</button></div>
-<div class="lb-scroll" id="lb-scroll"><p class="lb-loading" id="lb-loading">Carregando página em alta resolução…</p><img id="lb-img" alt="Página completa do guia RENAVE 2026/2027" hidden></div>
+<div class="lb-scroll" id="lb-scroll"><img id="lb-img" alt="Página completa do guia RENAVE 2026/2027" decoding="async"></div>
 <button type="button" class="lb-nav lb-prev" id="lb-prev" aria-label="Página anterior">‹</button>
 <button type="button" class="lb-nav lb-next" id="lb-next" aria-label="Próxima página">›</button>
 <p class="lb-foot">Toque duas vezes ou use o botão Zoom para aproximar · arraste para navegar · setas trocam de página</p>
 </div>
 <script>
-// Amostras: pré-carrega páginas em alta ao aproximar do carrossel para zoom instantâneo
+// Sticky CTA mobile: esconde enquanto o botão principal do Hero já estiver na tela
+(function(){
+  const st=document.querySelector(".sticky"),hc=document.querySelector(".hero .cta");
+  if(!st||!hc||!("IntersectionObserver" in window))return;
+  new IntersectionObserver(e=>{st.classList.toggle("hide",e[0].isIntersecting);},{threshold:.1}).observe(hc);
+})();
+// Amostras: pré-carrega .webp em alta ao aproximar do carrossel + páginas vizinhas
 (function(){
   const cards=[...document.querySelectorAll(".page-open")];
   const box=document.getElementById("lightbox"),img=document.getElementById("lb-img"),
         title=document.getElementById("lb-title"),count=document.getElementById("lb-count"),
-        scroll=document.getElementById("lb-scroll"),loading=document.getElementById("lb-loading"),
-        zoomBtn=document.getElementById("lb-zoom");
-  const cache={},inflight={};let cur=0,zoomed=false,queue=Promise.resolve();
-  function load(src){
-    if(cache[src])return Promise.resolve(cache[src]);
-    if(inflight[src])return inflight[src];
-    inflight[src]=queue=queue.then(()=>new Promise((res,rej)=>{
-      if(cache[src])return res(cache[src]);
-      const sc=document.createElement("script");sc.src=src;
-      sc.onload=()=>{cache[src]=window.__amostraPagina;const pre=new Image();pre.src=cache[src];res(cache[src]);};
-      sc.onerror=rej;document.head.appendChild(sc);
-    })).catch(err=>{delete inflight[src];throw err;});
-    return inflight[src];
+        scroll=document.getElementById("lb-scroll"),zoomBtn=document.getElementById("lb-zoom");
+  const ready={};let cur=0,zoomed=false;
+  function preload(src){
+    if(ready[src])return ready[src];
+    ready[src]=new Promise(res=>{
+      const im=new Image();im.decoding="async";
+      im.onload=im.onerror=()=>res(src);
+      im.src=src;
+    });
+    return ready[src];
   }
-  function prefetchAll(){cards.forEach(c=>load(c.dataset.full).catch(()=>{}));}
   const carousel=document.querySelector(".carousel");
   if(carousel&&"IntersectionObserver" in window){
-    const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){io.disconnect();prefetchAll();}},{rootMargin:"450px 0px"});
+    const io=new IntersectionObserver(e=>{
+      if(e[0].isIntersecting){io.disconnect();cards.forEach(c=>preload(c.dataset.full));}
+    },{rootMargin:"500px 0px"});
     io.observe(carousel);
   }
   function setZoom(z){zoomed=z;scroll.classList.toggle("zoomed",z);zoomBtn.textContent=z?"－ Zoom":"＋ Zoom";}
@@ -545,14 +555,10 @@ const CHECKOUT_URL = "https://pay.hotmart.com/E109278935G?checkoutMode=10";
     const req=cur,src=cards[cur].dataset.full,thumb=cards[cur].querySelector("img");
     title.textContent=cards[cur].dataset.title;
     count.textContent=(cur+1)+" / "+cards.length;
-    if(cache[src]){img.src=cache[src];img.hidden=false;loading.hidden=true;}
-    else{
-      if(thumb&&thumb.src){img.src=thumb.src;img.hidden=false;loading.hidden=true;}
-      else{img.hidden=true;loading.hidden=false;loading.textContent="Carregando página em alta resolução…";}
-      load(src).then(hd=>{if(cur===req){img.src=hd;img.hidden=false;loading.hidden=true;}})
-        .catch(()=>{if(cur===req&&img.hidden){loading.textContent="Não foi possível carregar. Feche e tente de novo.";}});
-    }
-    load(cards[(cur+1)%cards.length].dataset.full).catch(()=>{});
+    if(thumb&&thumb.src&&img.getAttribute("src")!==src)img.src=thumb.src;
+    preload(src).then(()=>{if(cur===req)img.src=src;});
+    preload(cards[(cur+1)%cards.length].dataset.full);
+    preload(cards[(cur-1+cards.length)%cards.length].dataset.full);
   }
   function open(i){box.hidden=false;document.body.style.overflow="hidden";show(i);document.getElementById("lb-close").focus();}
   function close(){box.hidden=true;document.body.style.overflow="";}
