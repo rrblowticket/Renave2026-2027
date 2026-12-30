@@ -275,20 +275,16 @@ img{height:auto}
 .testi-shell{position:relative;max-width:1060px;margin:0 auto}
 .testi-track{display:flex;gap:18px;overflow-x:auto;padding:8px 4px 20px;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .testi-track::-webkit-scrollbar{display:none}
-.testi-card{flex:0 0 82%;max-width:340px;scroll-snap-align:center;margin:0}
-.testi-frame{position:relative;aspect-ratio:9/16;border-radius:22px;background:linear-gradient(180deg,#fbfcfe,#eef3f8);border:1px solid #dbe4ee;box-shadow:0 18px 40px rgba(8,29,48,.16);overflow:hidden}
-.testi-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.testi-placeholder{position:absolute;inset:14px;border:2px dashed #b9c9da;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;color:#7d93ab;text-align:center;padding:20px}
-.testi-placeholder svg{width:52px;height:52px;color:#9db4ca}
-.testi-placeholder b{font-size:16px;color:#5b748e}
-.testi-placeholder small{font-size:13px;line-height:1.45}
-.testi-nav{position:absolute;top:42%;transform:translateY(-50%);z-index:3;width:44px;height:44px;border-radius:50%;border:1px solid #dbe4ee;background:#fff;color:var(--navy);font-size:26px;line-height:1;cursor:pointer;box-shadow:0 10px 24px rgba(8,29,48,.18)}
+.testi-card{flex:0 0 84%;max-width:350px;scroll-snap-align:center;margin:0}
+.testi-frame{position:relative;aspect-ratio:832/1680;border-radius:34px;background:#fff;border:none;box-shadow:0 14px 34px rgba(8,29,48,.14);overflow:hidden;cursor:zoom-in}
+.testi-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block;image-rendering:-webkit-optimize-contrast}
+.testi-nav{position:absolute;top:44%;transform:translateY(-50%);z-index:3;width:44px;height:44px;border-radius:50%;border:1px solid #dbe4ee;background:#fff;color:var(--navy);font-size:26px;line-height:1;cursor:pointer;box-shadow:0 10px 24px rgba(8,29,48,.18)}
 .testi-prev{left:-6px}.testi-next{right:-6px}
 .testi-dots{display:flex;justify-content:center;gap:8px;margin-top:2px}
 .testi-dots button{width:9px;height:9px;border-radius:999px;border:none;background:#cbd5e1;cursor:pointer;padding:0;transition:all .25s}
 .testi-dots button.on{width:26px;background:var(--green)}
 @media(min-width:700px){.testi-card{flex-basis:46%;max-width:360px}.testi-prev{left:-14px}.testi-next{right:-14px}}
-@media(min-width:1024px){.testi-card{flex-basis:29%;max-width:330px}.testi-track{gap:22px}}
+@media(min-width:1024px){.testi-card{flex-basis:31%;max-width:340px}.testi-track{gap:22px}}
 @media(prefers-reduced-motion:reduce){.testi-track{scroll-behavior:auto}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Meu estado já opera o RENAVE novo?","acceptedAnswer":{"@type":"Answer","text":"Na leitura de 19/11/2026, 12 UFs operavam o RENAVE Usados e outras estavam em homologação ou sem adesão. O guia traz o mapa e explica o que fazer em cada caso; a disponibilidade varia por UF e integradora."}},{"@type":"Question","name":"Serve para carro consignado?","acceptedAnswer":{"@type":"Answer","text":"Sim. O guia dedica um capítulo à consignação: contrato eletrônico prévio, prazo de 30 dias para a ATPV-e e a responsabilidade da loja pelas infrações do período."}}]}</script>
@@ -412,22 +408,22 @@ img{height:auto}
 <button type="button" class="testi-nav testi-prev" id="testi-prev" aria-label="Depoimento anterior">‹</button>
 <div class="testi-track" id="testi-track" aria-label="Carrossel de depoimentos">
 <figure class="testi-card"><div class="testi-frame">
-<img src="depoimentos/print-1.webp" alt="Depoimento de cliente 1" width="944" height="1680" decoding="async" loading="lazy">
+<img src="depoimentos/print-1.webp" alt="Depoimento de cliente 1" width="832" height="1680" decoding="async" loading="lazy">
 </div></figure>
 <figure class="testi-card"><div class="testi-frame">
-<img src="depoimentos/print-2.webp" alt="Depoimento de cliente 2" width="944" height="1680" decoding="async" loading="lazy">
+<img src="depoimentos/print-2.webp" alt="Depoimento de cliente 2" width="832" height="1680" decoding="async" loading="lazy">
 </div></figure>
 <figure class="testi-card"><div class="testi-frame">
-<img src="depoimentos/print-3.webp" alt="Depoimento de cliente 3" width="944" height="1680" decoding="async" loading="lazy">
+<img src="depoimentos/print-3.webp" alt="Depoimento de cliente 3" width="832" height="1680" decoding="async" loading="lazy">
 </div></figure>
 <figure class="testi-card"><div class="testi-frame">
-<img src="depoimentos/print-4.webp" alt="Depoimento de cliente 4" width="944" height="1680" decoding="async" loading="lazy">
+<img src="depoimentos/print-4.webp" alt="Depoimento de cliente 4" width="832" height="1680" decoding="async" loading="lazy">
 </div></figure>
 <figure class="testi-card"><div class="testi-frame">
-<img src="depoimentos/print-5.webp" alt="Depoimento de cliente 5" width="944" height="1680" decoding="async" loading="lazy">
+<img src="depoimentos/print-5.webp" alt="Depoimento de cliente 5" width="832" height="1680" decoding="async" loading="lazy">
 </div></figure>
 <figure class="testi-card"><div class="testi-frame">
-<img src="depoimentos/print-6.webp" alt="Depoimento de cliente 6" width="944" height="1680" decoding="async" loading="lazy">
+<img src="depoimentos/print-6.webp" alt="Depoimento de cliente 6" width="832" height="1680" decoding="async" loading="lazy">
 </div></figure>
 </div>
 <button type="button" class="testi-nav testi-next" id="testi-next" aria-label="Próximo depoimento">›</button>
@@ -603,6 +599,17 @@ const CHECKOUT_URL = "https://pay.hotmart.com/E109278935G?checkoutMode=10";
   if("IntersectionObserver" in window){
     new IntersectionObserver(e=>{inView=e[0].isIntersecting;if(inView)start();else stop();},{threshold:.15}).observe(track);
   }else{inView=true;start();}
+  // Ampliar print ao tocar/clicar no card
+  const tlb=document.createElement("div");
+  tlb.className="lightbox";tlb.hidden=true;tlb.setAttribute("role","dialog");tlb.setAttribute("aria-modal","true");tlb.setAttribute("aria-label","Depoimento ampliado");
+  tlb.innerHTML='<div class="lb-bar"><span class="t" id="tlb-t">Depoimento</span><button type="button" class="lb-btn" id="tlb-close" aria-label="Fechar">✕ Fechar</button></div><div class="lb-scroll" id="tlb-s"><img id="tlb-img" alt="Depoimento ampliado" style="max-height:84vh;width:auto;max-width:96vw;border-radius:26px"></div>';
+  document.body.appendChild(tlb);
+  const timg=tlb.querySelector("#tlb-img"),tt=tlb.querySelector("#tlb-t");
+  function tclose(){tlb.hidden=true;document.body.style.overflow="";paused=false;restart();}
+  tlb.querySelector("#tlb-close").addEventListener("click",tclose);
+  tlb.addEventListener("click",e=>{if(e.target===tlb||e.target===tlb.querySelector("#tlb-s"))tclose();});
+  document.addEventListener("keydown",e=>{if(!tlb.hidden&&e.key==="Escape")tclose();});
+  cards.forEach((c,i)=>{const im=c.querySelector("img");if(!im)return;c.querySelector(".testi-frame").addEventListener("click",()=>{paused=true;stop();timg.src=im.src;timg.alt=im.alt;tt.textContent="Depoimento "+(i+1)+" / "+cards.length;tlb.hidden=false;document.body.style.overflow="hidden";});});
 })();
 </script>
 </body>
