@@ -199,40 +199,34 @@ footer .wrap{max-width:860px}
 .trust{grid-column:1/-1;margin-top:44px;padding:24px 30px}
 }
 
-/* ===== Auditoria 29/12: imagens HQ + layout ===== */
+/* ===== Auditoria 29/12: imagens HQ + layout + mobile hero compacto ===== */
 img{height:auto}
 .hero h1 .ln{display:block}
-.hero h1{font-size:clamp(29px,8.4vw,34px);letter-spacing:-.01em}
+.hero h1{font-size:clamp(25px,7.2vw,31px);line-height:1.13;letter-spacing:-.01em;margin:10px 0 8px}
 .hero .mock{max-width:420px}
 .hero .mock img{filter:none}
 .page-card{flex-basis:232px}
 .page-card img{width:100%;aspect-ratio:600/848;object-fit:cover;background:#fff}
 .offer img{width:238px;box-shadow:none;border-radius:0}
-@media(min-width:700px){.hero h1{font-size:42px}.hero .mock{max-width:470px}.offer img{width:272px}}
-@media(min-width:1024px){.hero h1{font-size:48px;line-height:1.14}.hero .mock{max-width:505px}.carousel{max-width:940px}.offer img{width:292px}}
-
-/* ===== Auditoria 29/12: imagens HQ + layout ===== */
-img{height:auto}
-.hero h1 .ln{display:block}
-.hero h1{font-size:clamp(29px,8.4vw,34px);letter-spacing:-.01em}
-.hero .mock{max-width:420px}
-.hero .mock img{filter:none}
-.page-card{flex-basis:232px}
-.page-card img{width:100%;aspect-ratio:600/848;object-fit:cover;background:#fff}
-.offer img{width:238px;box-shadow:none;border-radius:0}
-@media(min-width:700px){.hero h1{font-size:42px}.hero .mock{max-width:470px}.offer img{width:272px}}
-@media(min-width:1024px){.hero h1{font-size:48px;line-height:1.14}.hero .mock{max-width:505px}.carousel{max-width:940px}.offer img{width:292px}}
-
-/* ===== Auditoria 29/12: imagens HQ + layout ===== */
-img{height:auto}
-.hero h1 .ln{display:block}
-.hero h1{font-size:clamp(29px,8.4vw,34px);letter-spacing:-.01em}
-.hero .mock{max-width:420px}
-.hero .mock img{filter:none}
-.page-card{flex-basis:232px}
-.page-card img{width:100%;aspect-ratio:600/848;object-fit:cover;background:#fff}
-.offer img{width:238px;box-shadow:none;border-radius:0}
-@media(min-width:700px){.hero h1{font-size:42px}.hero .mock{max-width:470px}.offer img{width:272px}}
+.offer-tag{display:inline-block;background:#fef9c3;color:#854d0e;border:1px solid #fde047;border-radius:999px;font-size:12.5px;font-weight:800;padding:6px 14px;margin-bottom:10px;letter-spacing:.01em}
+@media(max-width:699px){
+.bar{font-size:12px;padding:6px 10px}
+.hero{padding:18px 0 24px}
+.kicker{font-size:11px;padding:4px 11px}
+.hero .sub{font-size:14.5px;line-height:1.42;margin:0 0 12px}
+.hero .bullets{gap:7px;margin:0 0 14px}
+.hero .bullets li{padding:9px 12px;gap:10px;font-size:13.5px;line-height:1.35;border-radius:11px}
+.bic{flex:0 0 32px;height:32px}
+.bic svg{width:28px;height:28px}
+.cta-row{gap:10px}
+.hero .cta{padding:13px 16px;font-size:16.5px;gap:11px}
+.cart-ic{flex:0 0 40px;height:40px}
+.cart-ic svg{width:22px;height:22px}
+.hero .micro{margin-top:9px;font-size:12px}
+.hero .mock{margin:16px auto 18px;max-width:340px}
+.trust{margin-top:18px;padding:14px;gap:12px 10px}
+}
+@media(min-width:700px){.hero h1{font-size:42px;margin:16px 0 12px}.hero .mock{max-width:470px}.offer img{width:272px}}
 @media(min-width:1024px){.hero h1{font-size:48px;line-height:1.14}.hero .mock{max-width:505px}.carousel{max-width:940px}.offer img{width:292px}}
 
 /* ===== Amostras legíveis: cards grandes + toque para ampliar ===== */
@@ -301,9 +295,9 @@ img{height:auto}
 <h1><span class="ln">A fiscalização confere</span> <span class="ln hl">carro por carro.</span> <span class="ln">A sua loja sabe o que</span> <span class="ln">mudou no RENAVE?</span></h1>
 <p class="sub">Guia rápido e direto: o que a regra nova exige, onde já opera, quanto custa por carro e o checklist para deixar pátio, sistema e NF-e contando a mesma história.</p>
 <ul class="bullets">
-<li><span class="bic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><span>Multa de <b>R$ 293,47 por veículo</b> irregular — e reincidência pode tirar a loja do sistema por 180 dias</span></li>
-<li><span class="bic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><text x="12" y="18.5" text-anchor="middle" font-size="7.5" font-weight="800" fill="currentColor" stroke="none">30</text></svg></span><span>Consignado: contrato antes de vender, <b>30 dias</b> para a assinatura e multas do período na conta da loja</span></li>
-<li><span class="bic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></span><span>Custo real por operação: os R$ 5,48 federais são só a primeira camada</span></li>
+<li><span class="bic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><span>Multa de <b>R$ 293,47 por veículo</b> irregular — e reincidência pode tirar a loja do sistema por 180 dias</span></li>
+<li><span class="bic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M9.5 15.5l1.8 1.8 3.7-3.8"/></svg></span><span>Consignado: contrato antes de vender, <b>30 dias</b> para a assinatura e multas do período na conta da loja</span></li>
+<li><span class="bic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></span><span>Custo real por operação: os R$ 5,48 federais são só a primeira camada</span></li>
 </ul>
 <div class="cta-row">
 <a class="cta checkout" href="#oferta"><span class="cart-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.6"/><circle cx="17" cy="20" r="1.6"/><path d="M3 3h2l2.4 12.2a1.5 1.5 0 0 0 1.5 1.2h7.9a1.5 1.5 0 0 0 1.5-1.2L20 7H6"/></svg></span><span>QUERO O GUIA POR R$ 12,90<small>Acesso imediato · pagamento seguro via Hotmart</small></span></a>
@@ -446,6 +440,7 @@ img{height:auto}
 <li>Checklist de adequação (14 itens) + roteiro de 7 dias</li>
 <li>FAQ, glossário e fontes oficiais para conferir</li>
 </ul>
+<div class="offer-tag">Condição de lançamento · Edição atualizada 2026/2027</div>
 <div class="price"><small>por apenas</small> R$ 12,90</div>
 <p class="anchor">Pagamento único · acesso imediato após a confirmação · garantia de 7 dias</p>
 <a class="cta checkout" href="#oferta">QUERO O GUIA AGORA<small>Checkout seguro via Hotmart</small></a>
@@ -519,30 +514,45 @@ const CHECKOUT_URL = "https://pay.hotmart.com/E109278935G?checkoutMode=10";
 <p class="lb-foot">Toque duas vezes ou use o botão Zoom para aproximar · arraste para navegar · setas trocam de página</p>
 </div>
 <script>
-// Amostras: toque para ampliar (lightbox com página inteira sob demanda)
+// Amostras: pré-carrega páginas em alta ao aproximar do carrossel para zoom instantâneo
 (function(){
   const cards=[...document.querySelectorAll(".page-open")];
   const box=document.getElementById("lightbox"),img=document.getElementById("lb-img"),
         title=document.getElementById("lb-title"),count=document.getElementById("lb-count"),
         scroll=document.getElementById("lb-scroll"),loading=document.getElementById("lb-loading"),
         zoomBtn=document.getElementById("lb-zoom");
-  const cache={};let cur=0,zoomed=false;
+  const cache={},inflight={};let cur=0,zoomed=false,queue=Promise.resolve();
   function load(src){
     if(cache[src])return Promise.resolve(cache[src]);
-    return new Promise((res,rej)=>{
+    if(inflight[src])return inflight[src];
+    inflight[src]=queue=queue.then(()=>new Promise((res,rej)=>{
+      if(cache[src])return res(cache[src]);
       const sc=document.createElement("script");sc.src=src;
-      sc.onload=()=>{cache[src]=window.__amostraPagina;res(cache[src]);};
+      sc.onload=()=>{cache[src]=window.__amostraPagina;const pre=new Image();pre.src=cache[src];res(cache[src]);};
       sc.onerror=rej;document.head.appendChild(sc);
-    });
+    })).catch(err=>{delete inflight[src];throw err;});
+    return inflight[src];
+  }
+  function prefetchAll(){cards.forEach(c=>load(c.dataset.full).catch(()=>{}));}
+  const carousel=document.querySelector(".carousel");
+  if(carousel&&"IntersectionObserver" in window){
+    const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){io.disconnect();prefetchAll();}},{rootMargin:"450px 0px"});
+    io.observe(carousel);
   }
   function setZoom(z){zoomed=z;scroll.classList.toggle("zoomed",z);zoomBtn.textContent=z?"－ Zoom":"＋ Zoom";}
   function show(i){
     cur=(i+cards.length)%cards.length;setZoom(false);scroll.scrollTop=0;scroll.scrollLeft=0;
+    const req=cur,src=cards[cur].dataset.full,thumb=cards[cur].querySelector("img");
     title.textContent=cards[cur].dataset.title;
     count.textContent=(cur+1)+" / "+cards.length;
-    img.hidden=true;loading.hidden=false;loading.textContent="Carregando página em alta resolução…";
-    load(cards[cur].dataset.full).then(src=>{img.src=src;img.hidden=false;loading.hidden=true;})
-      .catch(()=>{loading.textContent="Não foi possível carregar. Feche e tente de novo.";});
+    if(cache[src]){img.src=cache[src];img.hidden=false;loading.hidden=true;}
+    else{
+      if(thumb&&thumb.src){img.src=thumb.src;img.hidden=false;loading.hidden=true;}
+      else{img.hidden=true;loading.hidden=false;loading.textContent="Carregando página em alta resolução…";}
+      load(src).then(hd=>{if(cur===req){img.src=hd;img.hidden=false;loading.hidden=true;}})
+        .catch(()=>{if(cur===req&&img.hidden){loading.textContent="Não foi possível carregar. Feche e tente de novo.";}});
+    }
+    load(cards[(cur+1)%cards.length].dataset.full).catch(()=>{});
   }
   function open(i){box.hidden=false;document.body.style.overflow="hidden";show(i);document.getElementById("lb-close").focus();}
   function close(){box.hidden=true;document.body.style.overflow="";}
